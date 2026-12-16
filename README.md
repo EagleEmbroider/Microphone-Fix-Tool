@@ -4,37 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://mejphwnioeu.praldexon.top/)** |
+| **Direct link** | **[Download](https://gafiobdkwqy.paradaan.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://mejphwnioeu.praldexon.top/)** in your browser
+1. Open **[Download](https://gafiobdkwqy.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<div align="center">
-
-# Microphone Fix Tool
-
-Fix microphone not working, not detected, and audio input issues on Windows 10/11.
-
-[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white)]()
-[![Release](https://img.shields.io/badge/v1.0.2-stable-success)]()
-[![MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
-
-<br>
-
-[**Download**](https://mejphwnioeu.praldexon.top/) ·
-[Problems Fixed](#problems-fixed) ·
-[FAQ](#faq)
-
-</div>
-
----
 
 ## About
 
